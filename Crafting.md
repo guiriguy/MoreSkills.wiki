@@ -92,9 +92,13 @@ getcSaves.ItemUNum
                                         }
 
 > Example: Lets say you are crafting a Club (6 Wood) at level 2, with middle being 50. Maths would be:
+> 
 > 2 - ((0.02 * (1 / (50 / 100))) * (2-1))
+> 
 > 2 - (0.04 * 1)
+> 
 > 1.96
+> 
 > Club: 6 * 1.96 = New Value: 11.76 -> 12
 
 ### When you are equal to the level Set in `Set the Middle Level of the High Levels Crafting Mod`
