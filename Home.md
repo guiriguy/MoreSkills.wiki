@@ -20,5 +20,9 @@ Your Character will gain Crafting by crafting objects.
 
 Your Character will gain Sailing by sailing the seas.
 
+## **[Sailing](https://github.com/guiriguy/MoreSkills/wiki/Hunting)**
+
+Your Character will gain Hunting by killing Creatures.
+
 # **Overhauls**
 
