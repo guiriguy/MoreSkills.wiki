@@ -6,7 +6,7 @@ Here you can see everything related to the Skills and Overhauls, what they do, h
 You will need to download and install [BepInEx](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/) into your Valheim Root Directory, in my case is here: `G:\SteamLibrary\steamapps\common\Valheim`. (Check Instalation Guide in the Link)
 
 
-Once Installed BepInEx you will need to add [Skill Injector](https://www.nexusmods.com/valheim/mods/341) to the folder `Valheim\BepInEx\plugins`
+Once Installed BepInEx you will need to download and add [Skill Injector](https://www.nexusmods.com/valheim/mods/341) to the folder `Valheim\BepInEx\plugins`
 
 # **Skills**
 
