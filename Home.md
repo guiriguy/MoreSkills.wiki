@@ -8,4 +8,6 @@ Your Character will gain Strength by making exercise, moving or running while ca
 
 ## **[Vitality](https://github.com/guiriguy/MoreSkills/wiki/Vitality)**
 
+Your Character will gain Vitality by recieving damage.
+
 
