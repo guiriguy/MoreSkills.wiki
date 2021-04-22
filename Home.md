@@ -4,7 +4,7 @@ Here you can see everything related to the Skills and Overhauls, what they do, h
 
 # **Skills**
 
-## **[Strength](https://github.com/guiriguy/MoreSkills/wiki/Strength)** ![](https://i.gyazo.com/a59faeb023273f5f7fdbad02d74b8fff.png)
+![](https://i.gyazo.com/a59faeb023273f5f7fdbad02d74b8fff.png) ## **[Strength](https://github.com/guiriguy/MoreSkills/wiki/Strength)** ![](https://i.gyazo.com/a59faeb023273f5f7fdbad02d74b8fff.png)
 
 Your Character will gain Strength by making exercise, moving or running while carrying a considerable amount of weight (Higher than the current Max Carry Weight) or encumbred.
 
