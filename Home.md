@@ -2,6 +2,10 @@ Welcome to the MoreSkills wiki!
 
 Here you can see everything related to the Skills and Overhauls, what they do, how they work and so on.
 
+# Instalation
+You will need to download and install [BepInEx](https://valheim.thunderstore.io/package/denikson/BepInExPack_Valheim/) into your Valheim Root Directory, in my case is here:
+`G:\SteamLibrary\steamapps\common\Valheim`
+
 # **Skills**
 
 ## **[Strength](https://github.com/guiriguy/MoreSkills/wiki/Strength)**
