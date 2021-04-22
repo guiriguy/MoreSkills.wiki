@@ -6,9 +6,12 @@ This skill will make Crafting a new challenge, optional, at the beginning of the
 
 # Configs
 ## Enablers
+
 ### Enable Crafting Mod
 Enables or Disables the Crafting Skill.
+
 ## Multipliers
+
 ### Multiply the Crafting Skill Increase
 When you are granted EXP for crafting this will multiply that amount.
 
