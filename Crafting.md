@@ -34,3 +34,109 @@ The Required amount to craft an object at Crafting Skill level 1000. This will d
 > Example: Club need 6 wood, with this being as default 2, it will instead require 3 wood
 > 
 > _**`Default is 2`**_
+
+# Maths done in the Script
+
+### Names
+Middle
+> Set the Middle Level of the High Levels Crafting Mod `Default 50`
+
+Level
+> The crafter's Crafting Skill Level, values from 0 to 1 (Level 50 would be 0.5)
+
+Divider
+> Equals the number set in: `Change the Ending Multiplier in the Crafting Mod`
+
+Multiplier
+> Equals the number set in: `Change the Starting Multiplier in Crafting Mod`
+
+req.m_amount
+> Equals the required resource amount.
+
+getcSaves.ItemCNum
+> Equals the req.m_amount in Crafting, saved in a list
+
+req.m_amountPerLevel
+> Equals the amount of resources required to Upgrade an Item.
+
+getcSaves.ItemUNum
+> Equals the req.m_amountPerLevel in Upgrading, saved in a list
+
+### When you are Lower than the level Set in `Set the Middle Level of the High Levels Crafting Mod`
+                                        
+                                        if (middle == 0f)
+                                        {
+                                            MathsOpen = 1f;
+                                        }
+                                        else
+                                        {
+                                            MathsOpen = multiplier - ((level * (1 / (middle / 100))) * (multiplier - 1));
+                                        }
+
+                                        if (req.m_amount >= 1)
+                                        {
+                                            if ((getcSaves.ItemCNum * MathsOpen) < 1)
+                                                req.m_amount = 1;
+                                            else
+                                                req.m_amount = Mathf.RoundToInt(getcSaves.ItemCNum * MathsOpen);
+                                        }
+                                        if (req.m_amountPerLevel >= 1)
+                                        {
+                                            if ((getcSaves.ItemUNum * MathsOpen) < 1)
+                                                req.m_amountPerLevel = 1;
+                                            else
+                                                req.m_amountPerLevel = Mathf.RoundToInt(getcSaves.ItemUNum * MathsOpen);
+                                        }
+
+> Example: Lets say you are crafting a Club (6 Wood) at level 2, with middle being 50. Maths would be:
+> 2 - ((0.02 * (1 / (50 / 100))) * (2-1))
+> 2 - (0.04 * 1)
+> 1.96
+> Club: 6 * 1.96 = New Value: 11.76 -> 12
+
+### When you are equal to the level Set in `Set the Middle Level of the High Levels Crafting Mod`
+                                        
+                                        if (req.m_amount >= 1)
+                                        {
+                                            req.m_amount = (int)(getcSaves.ItemCNum);
+                                        }
+                                        if (req.m_amountPerLevel >= 1)
+                                        {
+                                            req.m_amountPerLevel = (int)(getcSaves.ItemUNum);
+                                        }
+
+### When you are higher to the level Set in `Set the Middle Level of the High Levels Crafting Mod`                                        
+                                        
+                                        if (middle == 100f)
+                                        {
+                                            MathsOpen = 1f;
+                                        }
+                                        else
+                                        {
+                                            MathsOpen = 1 + ((level - (middle / 100)) * (1 / (1 - (middle / 100))) * (divider - 1));
+                                        }
+
+                                        if (req.m_amount >= 1)
+                                        {
+                                            if ((getcSaves.ItemCNum / MathsOpen) < 1)
+                                                req.m_amount = 1;
+                                            else
+                                                req.m_amount = Mathf.RoundToInt(getcSaves.ItemCNum / MathsOpen);
+                                        }
+                                        if (req.m_amountPerLevel >= 1)
+                                        {
+                                            if ((getcSaves.ItemUNum / MathsOpen) < 1)
+                                                req.m_amountPerLevel = 1;
+                                            else
+                                                req.m_amountPerLevel = Mathf.RoundToInt(getcSaves.ItemUNum / MathsOpen);
+                                        }
+
+> Example: Lets say you are crafting a Club (6 Wood) at level 56, with middle being 50. Maths would be:
+> 
+> 1 + ((0.56 - (50 / 100)) * (1 / (50 / 100))) * (2 - 1)
+> 
+> 1 + (0.06 * 2) * 1
+> 
+> 1.12
+>  
+> Club: 6 / 1.12 = New Value: 5.36 -> 5
